@@ -1,6 +1,6 @@
 # Henry's public text
 
-Content revision bb1e7dc29d1f5a629de47e9a9a34e4c9e05e4631c0105cf695935c8c30a7f133
+Content revision d1b37914c6c9c4cc00693d787b7c1672c9ebe4593b17a21f684cf18eb8dc09b0
 
 ## Places I've Studied
 
@@ -102,17 +102,17 @@ I built an Excel/VBA configuration engine that automated banking app setup for 1
 
 I evaluated AI uses in insurance and personal banking, including medical document review. My proposals set out the data and controls each workflow would need and identified where staff should review the AI’s output.
 
-## Web Developer, Digital Content Support
+## Customer Experience Design
 
 Experience
 Source ID experience:kiwiview
 Original https://www.henryw.me/#/experience#work-kiwiview
 
-At Kiwiview, I developed the company’s website and created digital content for its study-tour and travel programmes.
+At KiwiView, I helped plan activities for visiting groups and designed materials to introduce the company’s travel and study-tour programmes to prospective participants.
 
-I designed, developed, deployed and maintained the company website.
+I helped plan itineraries for visiting groups. For golf tours, that included local excursions alongside time on the course.
 
-I created website copy, branding materials and promotional content for its study-tour and travel programmes.
+I designed digital content and branded materials that showed prospective participants what the programmes offered.
 
 ## How AI changes the course of writing
 
@@ -1598,7 +1598,7 @@ Original https://www.henryw.me/#/cv#experience
 
 Cloud, Data & AI Consulting Intern Jul 2026 – Dec 2026 PwC, Hong Kong Developed 5+ AI agents and workflows for financial-services and public-sector clients using retrieval-augmented generation (RAG) and integrations through the Model Context Protocol (MCP) and APIs. Integrated enterprise data in SQL and designed reusable models for Power BI reporting. Researched and ranked 40+ AI use cases by business value and feasibility for an IT operations roadmap. Defined workflows, data requirements and architecture for the priority cases. Researched how enterprises could adopt JEV decision models, evaluate knowledge graphs and handle complex documents in RAG ingestion pipelines. Student Research Assistant May 2024 – Present Speech, Language & Reading Lab, HKU Analysed children’s Chinese character reading data and validated neural models of pronunciation learning.
 
-Built computational models to study how people acquire knowledge and apply it to new problems. Digital Transformation Intern Jul 2024 – Dec 2024 HSBC, Hong Kong Automated banking app configuration for 10+ insurance products across 5+ markets using Excel/VBA. Captured business, design and engineering requirements in reusable data models and maintained a library of 50+ interface components. Evaluated AI use cases in insurance and personal banking, including medical document review. Proposed workflows that specified where staff should review AI outputs. Web Developer, Digital Content Support Jun 2023 – Dec 2023 Kiwiview International Limited, New Zealand Designed, developed, deployed and maintained the company website. Produced branding and content for travel programmes.
+Built computational models to study how people acquire knowledge and apply it to new problems. Digital Transformation Intern Jul 2024 – Dec 2024 HSBC, Hong Kong Automated banking app configuration for 10+ insurance products across 5+ markets using Excel/VBA. Captured business, design and engineering requirements in reusable data models and maintained a library of 50+ interface components. Evaluated AI use cases in insurance and personal banking, including medical document review. Proposed workflows that specified where staff should review AI outputs. Customer Experience Design Jun 2023 – Dec 2023 KiwiView International Limited, New Zealand Helped plan itineraries and group activities for travel and study tours, including local excursions for golf tour groups. Designed digital content and branded materials to introduce the programmes to prospective participants.
 
 ## Publications
 

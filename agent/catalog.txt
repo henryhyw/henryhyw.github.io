@@ -1,6 +1,6 @@
 # Henry's public source catalogue
 
-Content revision bb1e7dc29d1f5a629de47e9a9a34e4c9e05e4631c0105cf695935c8c30a7f133
+Content revision d1b37914c6c9c4cc00693d787b7c1672c9ebe4593b17a21f684cf18eb8dc09b0
 172 sources
 
 ## Places I've Studied
@@ -93,7 +93,7 @@ Read https://ask-henry.whenry6688.workers.dev/agent/sources/experience%3Ahsbc?fo
 
 At HSBC, I worked with business specialists, regional product teams, designers and engineers to turn insurance product requirements into banking app configurations that teams could reuse across markets. I also assessed where AI could support insurance and personal banking workflows. I built an Excel/VBA configuration engine that automated banking app setup for 10+ insurance products across 5+ markets.
 
-## Web Developer, Digital Content Support
+## Customer Experience Design
 
 Experience
 Section experience
@@ -101,7 +101,7 @@ Source ID experience:kiwiview
 Original https://www.henryw.me/#/experience#work-kiwiview
 Read https://ask-henry.whenry6688.workers.dev/agent/sources/experience%3Akiwiview?format=text
 
-At Kiwiview, I developed the company’s website and created digital content for its study-tour and travel programmes. I designed, developed, deployed and maintained the company website. I created website copy, branding materials and promotional content for its study-tour and travel programmes.
+At KiwiView, I helped plan activities for visiting groups and designed materials to introduce the company’s travel and study-tour programmes to prospective participants. I helped plan itineraries for visiting groups. For golf tours, that included local excursions alongside time on the course. I designed digital content and branded materials that showed prospective participants what the programmes offered.
 
 ## How AI changes the course of writing
 
