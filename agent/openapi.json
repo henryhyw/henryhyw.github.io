@@ -7,7 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://ask-henry.whenry6688.workers.dev/agent"
+      "url": "https://ask.henryw.me/agent"
     }
   ],
   "security": [],

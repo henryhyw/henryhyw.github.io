@@ -8,19 +8,19 @@ Henry's public writing, research, projects, experience and personal reflections 
 2. Develop the answer in your own conversation. You handle interpretation, comparison, translation and synthesis. Explore connections beyond repeated words and page categories. Read personal reflections alongside research and projects when the question benefits from them.
 3. Re-read specific sources when useful and include original links where they support the answer. Open a visual page when the visitor asks to see it.
 
-For a smaller context budget or a focused question, read the [complete catalogue](https://www.henryw.me/agent/catalog.txt), then fetch [whole sections together](https://ask-henry.whenry6688.workers.dev/agent/context?section=research,fragments&format=text). Choose sections according to the question. Keyword search is an optional shortcut for locating names, phrases and technical terms. It does not determine which material you are allowed to explore.
+For a smaller context budget or a focused question, read the [complete catalogue](https://www.henryw.me/agent/catalog.txt), then fetch [whole sections together](https://ask.henryw.me/agent/context?section=research,fragments&format=text). Choose sections according to the question. Keyword search is an optional shortcut for locating names, phrases and technical terms. It does not determine which material you are allowed to explore.
 
 Check whether your fetch tool has truncated the response. If it has, use section context or individual source reads to retrieve the omitted material. Every source has its own ID and original link. The context endpoint reports the number of sources and characters, and returns the entire requested scope without pagination.
 
 ## Read the API
 
-- [Capabilities and sections](https://ask-henry.whenry6688.workers.dev/agent?format=text)
-- [Whole-site context](https://ask-henry.whenry6688.workers.dev/agent/context?format=text)
-- [Research and Fragments together](https://ask-henry.whenry6688.workers.dev/agent/context?section=research,fragments&format=text)
-- [Source catalogue, first 20 records](https://ask-henry.whenry6688.workers.dev/agent/sources?format=text)
-- [Research sources](https://ask-henry.whenry6688.workers.dev/agent/sources?section=research&format=text)
-- [A complete source](https://ask-henry.whenry6688.workers.dev/agent/sources/research%3Abright?format=text)
-- [Read several sources together](https://ask-henry.whenry6688.workers.dev/agent/read?ids=experience%3Apwc,projects%3ApwcRag&format=text)
+- [Capabilities and sections](https://ask.henryw.me/agent?format=text)
+- [Whole-site context](https://ask.henryw.me/agent/context?format=text)
+- [Research and Fragments together](https://ask.henryw.me/agent/context?section=research,fragments&format=text)
+- [Source catalogue, first 20 records](https://ask.henryw.me/agent/sources?format=text)
+- [Research sources](https://ask.henryw.me/agent/sources?section=research&format=text)
+- [A complete source](https://ask.henryw.me/agent/sources/research%3Abright?format=text)
+- [Read several sources together](https://ask.henryw.me/agent/read?ids=experience%3Apwc,projects%3ApwcRag&format=text)
 - [OpenAPI definition](https://www.henryw.me/agent/openapi.json)
 
 All API operations use GET. Add format=text for plain text or format=json for JSON. The default is JSON. Accept: text/plain also selects text. Catalogue and search responses include total, offset, limit and a next URL when more records remain. Follow next until you have enough material. Limit defaults to 20 and can be at most 50. Batch reading accepts up to 20 comma-separated IDs and reports missing IDs explicitly. Source IDs remain stable when titles change.

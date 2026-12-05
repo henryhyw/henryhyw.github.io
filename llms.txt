@@ -10,5 +10,5 @@ Read and reason with the public text using ordinary HTTP requests. No setup is n
 - [Browser-readable guide](https://www.henryw.me/agent/guide.html)
 - [Complete public text, recommended starting context](https://www.henryw.me/agent/archive.txt)
 - [Complete source catalogue](https://www.henryw.me/agent/catalog.txt)
-- [Text API](https://ask-henry.whenry6688.workers.dev/agent?format=text)
+- [Text API](https://ask.henryw.me/agent?format=text)
 - [OpenAPI definition](https://www.henryw.me/agent/openapi.json)
