@@ -3,8 +3,8 @@
 <style>body{max-width:78ch;margin:40px auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif;color:#222;background:#fff}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}a{color:#235c9b}</style></head>
 <body><main><h1>Henry&#39;s public source catalogue</h1><pre># Henry&#39;s public source catalogue
 
-Content revision bc8aa1d0cb639527c5de56d8b330be5b98c524a416649301b2bf1d5ce2733341
-172 sources
+Content revision e79a33f92034a587fe789e28875e933ccf23348561adc82db9bdb027aaa819af
+175 sources
 
 ## Places I&#39;ve Studied
 
@@ -974,7 +974,7 @@ Source ID document-review:overview
 Original <a href="https://www.henryw.me/#/document-review">https://www.henryw.me/#/document-review</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Aoverview?format=text">https://ask.henryw.me/agent/sources/document-review%3Aoverview?format=text</a>
 
-AI-assisted risk review of monthly reports At PwC, I built an AI workflow to help a public-sector client review its monthly reports and flag potential risks for follow-up. 01 Overview
+AI-assisted risk review of monthly reports At PwC, I designed and built an AI workflow to flag potential risks in a public-sector client’s monthly reports, each about 300 pages long. It extracts evidence from every page, then brings together observations from different sections and applies the criteria I defined for each risk. Reviewers can verify each proposed finding against the original pages. 01 Overview
 
 ## Flagging risks in monthly reports
 
@@ -984,9 +984,19 @@ Source ID document-review:prepare-the-evidence-for-a-decision
 Original <a href="https://www.henryw.me/#/document-review#prepare-the-evidence-for-a-decision">https://www.henryw.me/#/document-review#prepare-the-evidence-for-a-decision</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Aprepare-the-evidence-for-a-decision?format=text">https://ask.henryw.me/agent/sources/document-review%3Aprepare-the-evidence-for-a-decision?format=text</a>
 
-The client’s reviewers needed to check each report, roughly 300 pages, for more than five categories of risk. The evidence for a single finding could be spread across the report. A measurement in one section, for example, might need to be read alongside a follow-up in another. I designed the workflow to read every page and collect evidence before assessing each risk against criteria I defined.
+The client’s reviewers had to check each monthly report for more than five categories of risk. Each report was about 300 pages long. Reading it page by page took time, and deciding whether to flag a single issue could require evidence from several sections. I designed an AI workflow with two stages, evidence extraction and risk assessment.
 
-## Assessment guidance defines what to collect and how to judge it
+## Full-report reading and risk assessment
+
+Risk Assessment Across Long Documents
+Section document-review
+Source ID document-review:full-report-reading-and-risk-assessment
+Original <a href="https://www.henryw.me/#/document-review#full-report-reading-and-risk-assessment">https://www.henryw.me/#/document-review#full-report-reading-and-risk-assessment</a>
+Read <a href="https://ask.henryw.me/agent/sources/document-review%3Afull-report-reading-and-risk-assessment?format=text">https://ask.henryw.me/agent/sources/document-review%3Afull-report-reading-and-risk-assessment?format=text</a>
+
+I used the client’s risk definitions to decide what the AI should look for in each report. For example, a report might record an issue in one section and its resolution in another. To tell whether the issue was still open at the reporting date, the AI needs the status and date recorded in each entry. It also needs to check that both entries refer to the same issue.
+
+## What to collect and how to assess it
 
 Risk Assessment Across Long Documents
 Section document-review
@@ -994,9 +1004,9 @@ Source ID document-review:designing-around-delivery-constraints
 Original <a href="https://www.henryw.me/#/document-review#designing-around-delivery-constraints">https://www.henryw.me/#/document-review#designing-around-delivery-constraints</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Adesigning-around-delivery-constraints?format=text">https://ask.henryw.me/agent/sources/document-review%3Adesigning-around-delivery-constraints?format=text</a>
 
-I translated each risk’s definition into evidence requirements and decision rules. The requirements guide what the model extracts. The rules explain how those observations should be interpreted together. Optional source guidance identifies sections likely to contain useful context. 03 Evidence extraction
+I translated each risk definition into evidence requirements and decision rules. The requirements specify which facts the model should look for. The rules specify which combinations of facts support a finding and which qualifications can change the assessment. I also identified sections and tables likely to contain useful evidence so the model has somewhere specific to look when it needs to check the source.
 
-## Page-level extraction gives scattered observations a shared structure.
+## What an evidence record preserves
 
 Risk Assessment Across Long Documents
 Section document-review
@@ -1004,9 +1014,9 @@ Source ID document-review:designing-reusable-evidence-records
 Original <a href="https://www.henryw.me/#/document-review#designing-reusable-evidence-records">https://www.henryw.me/#/document-review#designing-reusable-evidence-records</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Adesigning-reusable-evidence-records?format=text">https://ask.henryw.me/agent/sources/document-review%3Adesigning-reusable-evidence-records?format=text</a>
 
-I use the table of contents (TOC) and verified headings to split the report at section boundaries where possible. Each reading task covers up to eight pages and can include the preceding page when a table or section continues. A vision-language model (VLM) reads the rendered pages so it can interpret text, tables and figures in their original layout. Each chunk can produce several evidence records.
+I used the table of contents and verified headings to group related pages. Each group covers up to eight pages and can include the preceding page if a table or section continues. A vision-language model reads the pages and interprets the text, tables and figures in their original layout. A page can contain several facts that matter to different risks.
 
-## Each risk is assessed against the collected evidence.
+## How evidence becomes a finding
 
 Risk Assessment Across Long Documents
 Section document-review
@@ -1014,9 +1024,9 @@ Source ID document-review:reusing-evidence-across-assessments
 Original <a href="https://www.henryw.me/#/document-review#reusing-evidence-across-assessments">https://www.henryw.me/#/document-review#reusing-evidence-across-assessments</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Areusing-evidence-across-assessments?format=text">https://ask.henryw.me/agent/sources/document-review%3Areusing-evidence-across-assessments?format=text</a>
 
-For each risk, the AI model applies the relevant decision rules to the collected records. It connects observations across pages and explains how they support or qualify a finding. Several assessments can draw on the same record while preserving its original reference. The model also receives the document index. When a conclusion needs context missing from a record, it can revisit the relevant source pages.
+Once evidence has been collected from across the report, the model assesses each risk against the decision rules I wrote. It reads the relevant records together and explains which observations support the finding and which qualify it. The same record can inform more than one assessment and keeps its original page reference in each one.
 
-## Parallel processing makes full-report assessment practical
+## Processing a report in parallel
 
 Risk Assessment Across Long Documents
 Section document-review
@@ -1024,9 +1034,9 @@ Source ID document-review:implementing-the-review-workflow
 Original <a href="https://www.henryw.me/#/document-review#implementing-the-review-workflow">https://www.henryw.me/#/document-review#implementing-the-review-workflow</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Aimplementing-the-review-workflow?format=text">https://ask.henryw.me/agent/sources/document-review%3Aimplementing-the-review-workflow?format=text</a>
 
-Independent chunks are read in parallel, followed by parallel risk assessments that reuse the shared ledger. Source-page checks can also run together when more context is needed. Across three sample reports of a few hundred pages, the estimated average was about five minutes and US$0.68 in model calls. The estimate combines measured page rendering with recorded model timings and usage. 05 Presenting the assessment
+Groups of pages are read in parallel during extraction. Once the ledger is complete, the individual risk assessments can also run in parallel because each draws on the collected evidence and applies its own decision rules. Across three sample reports of a few hundred pages, the estimated average was about five minutes and US$0.68 in model calls.
 
-## The review interface keeps each finding beside its source.
+## Reviewing a finding against the original report
 
 Risk Assessment Across Long Documents
 Section document-review
@@ -1034,7 +1044,27 @@ Source ID document-review:reviewing-findings-against-the-source
 Original <a href="https://www.henryw.me/#/document-review#reviewing-findings-against-the-source">https://www.henryw.me/#/document-review#reviewing-findings-against-the-source</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Areviewing-findings-against-the-source?format=text">https://ask.henryw.me/agent/sources/document-review%3Areviewing-findings-against-the-source?format=text</a>
 
-I organised the workspace around a finding list, an interpretation panel and a continuous report viewer. Selecting an interpretation opens its cited page while keeping the reasoning visible. This makes the evidence and the conclusion easy to compare. The Evidence Explorer shows which pages support the final assessment and what other context was considered. The interactive example below uses a fictional report.
+The review workspace presents the AI’s assessment as a list of findings. I organised each finding around a short conclusion and a series of page-linked passages that explain the evidence behind it. Selecting a passage opens the corresponding page in the report viewer beside the explanation. The reviewer can read the surrounding pages without losing their place in the finding.
+
+## Checking what else the report says
+
+Risk Assessment Across Long Documents
+Section document-review
+Source ID document-review:checking-evidence-beyond-the-finding
+Original <a href="https://www.henryw.me/#/document-review#checking-evidence-beyond-the-finding">https://www.henryw.me/#/document-review#checking-evidence-beyond-the-finding</a>
+Read <a href="https://ask.henryw.me/agent/sources/document-review%3Achecking-evidence-beyond-the-finding?format=text">https://ask.henryw.me/agent/sources/document-review%3Achecking-evidence-beyond-the-finding?format=text</a>
+
+The Evidence Explorer shows the evidence collected for each risk by page. It distinguishes the pages cited in the assessment from additional material extracted for context. A reviewer can select a page to see what the AI took from it and inspect the original. They can do this for areas where the AI found no issue as well.
+
+## Recording the reviewer’s decision
+
+Risk Assessment Across Long Documents
+Section document-review
+Source ID document-review:recording-review-decisions
+Original <a href="https://www.henryw.me/#/document-review#recording-review-decisions">https://www.henryw.me/#/document-review#recording-review-decisions</a>
+Read <a href="https://ask.henryw.me/agent/sources/document-review%3Arecording-review-decisions?format=text">https://ask.henryw.me/agent/sources/document-review%3Arecording-review-decisions?format=text</a>
+
+When a finding needs judgement, the workspace shows the specific question that remains open and explains what limits the confidence of the assessment. Reviewers can confirm the finding, correct its category or wording, or reject it. A correction keeps the original AI assessment available for comparison and can include a reviewer’s note. The report summary brings those decisions together.
 
 ## AI for IT Operations
 
@@ -1174,7 +1204,7 @@ Source ID it-incident-analysis:overview
 Original <a href="https://www.henryw.me/#/it-incident-analysis">https://www.henryw.me/#/it-incident-analysis</a>
 Read <a href="https://ask.henryw.me/agent/sources/it-incident-analysis%3Aoverview?format=text">https://ask.henryw.me/agent/sources/it-incident-analysis%3Aoverview?format=text</a>
 
-At PwC, I helped build an AI agent that investigates IT service failures and reports its findings in Microsoft Teams. The report explains what went wrong in plain language and what it means for customers and operations. 01 Overview
+At PwC, I designed an AI agent to help IT support teams investigate service disruptions. A monitoring alert triggers the agent to retrieve logs for the affected service and find similar incidents and past fixes. It posts a report in Microsoft Teams explaining the likely impact and what the team should check next. 01 Overview
 
 ## Incident triage for IT support teams
 

@@ -1,6 +1,6 @@
 # Henry's public text
 
-Content revision bc8aa1d0cb639527c5de56d8b330be5b98c524a416649301b2bf1d5ce2733341
+Content revision e79a33f92034a587fe789e28875e933ccf23348561adc82db9bdb027aaa819af
 
 ## Places I've Studied
 
@@ -920,7 +920,7 @@ Risk Assessment Across Long Documents
 Source ID document-review:overview
 Original https://www.henryw.me/#/document-review
 
-AI-assisted risk review of monthly reports At PwC, I built an AI workflow to help a public-sector client review its monthly reports and flag potential risks for follow-up. 01 Overview
+AI-assisted risk review of monthly reports At PwC, I designed and built an AI workflow to flag potential risks in a public-sector client’s monthly reports, each about 300 pages long. It extracts evidence from every page, then brings together observations from different sections and applies the criteria I defined for each risk. Reviewers can verify each proposed finding against the original pages. 01 Overview
 
 ## Flagging risks in monthly reports
 
@@ -928,49 +928,73 @@ Risk Assessment Across Long Documents
 Source ID document-review:prepare-the-evidence-for-a-decision
 Original https://www.henryw.me/#/document-review#prepare-the-evidence-for-a-decision
 
-The client’s reviewers needed to check each report, roughly 300 pages, for more than five categories of risk. The evidence for a single finding could be spread across the report. A measurement in one section, for example, might need to be read alongside a follow-up in another. I designed the workflow to read every page and collect evidence before assessing each risk against criteria I defined. It flags potential risks and shows the pages behind each finding. I also built a review workspace where staff could verify the evidence and confirm, correct or reject the findings. 02 Workflow
+The client’s reviewers had to check each monthly report for more than five categories of risk. Each report was about 300 pages long. Reading it page by page took time, and deciding whether to flag a single issue could require evidence from several sections. I designed an AI workflow with two stages, evidence extraction and risk assessment. The AI can collect evidence from different sections in parallel, then assess each risk using the relevant evidence from the full report. The resulting findings appear in a review workspace where staff can read the explanation beside the original pages and record their decision. 02 Workflow
 
-## Assessment guidance defines what to collect and how to judge it
+## Full-report reading and risk assessment
+
+Risk Assessment Across Long Documents
+Source ID document-review:full-report-reading-and-risk-assessment
+Original https://www.henryw.me/#/document-review#full-report-reading-and-risk-assessment
+
+I used the client’s risk definitions to decide what the AI should look for in each report. For example, a report might record an issue in one section and its resolution in another. To tell whether the issue was still open at the reporting date, the AI needs the status and date recorded in each entry. It also needs to check that both entries refer to the same issue.
+
+## What to collect and how to assess it
 
 Risk Assessment Across Long Documents
 Source ID document-review:designing-around-delivery-constraints
 Original https://www.henryw.me/#/document-review#designing-around-delivery-constraints
 
-I translated each risk’s definition into evidence requirements and decision rules. The requirements guide what the model extracts. The rules explain how those observations should be interpreted together. Optional source guidance identifies sections likely to contain useful context. 03 Evidence extraction
+I translated each risk definition into evidence requirements and decision rules. The requirements specify which facts the model should look for. The rules specify which combinations of facts support a finding and which qualifications can change the assessment. I also identified sections and tables likely to contain useful evidence so the model has somewhere specific to look when it needs to check the source. 03 Evidence extraction
 
-## Page-level extraction gives scattered observations a shared structure.
+## What an evidence record preserves
 
 Risk Assessment Across Long Documents
 Source ID document-review:designing-reusable-evidence-records
 Original https://www.henryw.me/#/document-review#designing-reusable-evidence-records
 
-I use the table of contents (TOC) and verified headings to split the report at section boundaries where possible. Each reading task covers up to eight pages and can include the preceding page when a table or section continues. A vision-language model (VLM) reads the rendered pages so it can interpret text, tables and figures in their original layout. Each chunk can produce several evidence records. The extraction guidance focuses on facts that support, qualify or rule out a finding. Each record preserves enough context for the observation to remain meaningful when it is read alongside evidence from another section. Observed content The reported fact, including the quantities, conditions and qualifications needed to interpret it. Source context The document section, page and original item, such as a table row or paragraph.
+I used the table of contents and verified headings to group related pages. Each group covers up to eight pages and can include the preceding page if a table or section continues. A vision-language model reads the pages and interprets the text, tables and figures in their original layout. A page can contain several facts that matter to different risks. I designed the evidence records to store those observations individually, so a fact from one page can be assessed alongside material from another section and still be traced back to its place in the report. Observed content The reported fact, including the quantities, conditions and qualifications needed to interpret it. Source context The document section, page and original item, such as a table row or paragraph. Assessment relevance The risks the observation may inform and the context needed to assess its significance.
 
-Assessment relevance The risks the observation may inform and the context needed to assess its significance. The workflow collects 100+ records per report in an evidence ledger shared across the assessments. Item identifiers connect observations about the same subject and help recognise repeated evidence. Section paths distinguish similarly named tables or appendices. Several risks can then draw on the same observation while retaining its original reference. 04 Synthesis
+The workflow collects more than 100 records per report in a shared evidence ledger. When two sections refer to the same item, the records retain its reference so the assessment can connect the observations and recognise repeated evidence. The section and page references distinguish similarly named tables or appendices. 04 Synthesis
 
-## Each risk is assessed against the collected evidence.
+## How evidence becomes a finding
 
 Risk Assessment Across Long Documents
 Source ID document-review:reusing-evidence-across-assessments
 Original https://www.henryw.me/#/document-review#reusing-evidence-across-assessments
 
-For each risk, the AI model applies the relevant decision rules to the collected records. It connects observations across pages and explains how they support or qualify a finding. Several assessments can draw on the same record while preserving its original reference. The model also receives the document index. When a conclusion needs context missing from a record, it can revisit the relevant source pages. New evidence is added to the ledger before the assessment is refined. If a classification still requires human judgement, the finding includes a specific question for the reviewer.
+Once evidence has been collected from across the report, the model assesses each risk against the decision rules I wrote. It reads the relevant records together and explains which observations support the finding and which qualify it. The same record can inform more than one assessment and keeps its original page reference in each one. If a record leaves out a detail that could change the assessment, the model can use the report index to find and revisit the relevant pages. Any new evidence is added to the ledger before the finding is updated. If the remaining evidence leaves a judgement open, the finding puts that question to the reviewer.
 
-## Parallel processing makes full-report assessment practical
+## Processing a report in parallel
 
 Risk Assessment Across Long Documents
 Source ID document-review:implementing-the-review-workflow
 Original https://www.henryw.me/#/document-review#implementing-the-review-workflow
 
-Independent chunks are read in parallel, followed by parallel risk assessments that reuse the shared ledger. Source-page checks can also run together when more context is needed. Across three sample reports of a few hundred pages, the estimated average was about five minutes and US$0.68 in model calls. The estimate combines measured page rendering with recorded model timings and usage. 05 Presenting the assessment
+Groups of pages are read in parallel during extraction. Once the ledger is complete, the individual risk assessments can also run in parallel because each draws on the collected evidence and applies its own decision rules. Across three sample reports of a few hundred pages, the estimated average was about five minutes and US$0.68 in model calls. The estimate combines measured page rendering with recorded model timings and usage. 05 Review workspace
 
-## The review interface keeps each finding beside its source.
+## Reviewing a finding against the original report
 
 Risk Assessment Across Long Documents
 Source ID document-review:reviewing-findings-against-the-source
 Original https://www.henryw.me/#/document-review#reviewing-findings-against-the-source
 
-I organised the workspace around a finding list, an interpretation panel and a continuous report viewer. Selecting an interpretation opens its cited page while keeping the reasoning visible. This makes the evidence and the conclusion easy to compare. The Evidence Explorer shows which pages support the final assessment and what other context was considered. The interactive example below uses a fictional report. Review decisions complete the workflow. Reviewers can confirm, correct or reject a finding. The interface preserves the original assessment alongside corrections and notes, then carries the decisions into a report-level summary.
+The review workspace presents the AI’s assessment as a list of findings. I organised each finding around a short conclusion and a series of page-linked passages that explain the evidence behind it. Selecting a passage opens the corresponding page in the report viewer beside the explanation. The reviewer can read the surrounding pages without losing their place in the finding. In the fictional report below, the register marks an item complete while the approval record still shows a pending sign-off. Select the approval passage in the first finding to open that page, then compare it with the register before deciding how to record the item.
+
+## Checking what else the report says
+
+Risk Assessment Across Long Documents
+Source ID document-review:checking-evidence-beyond-the-finding
+Original https://www.henryw.me/#/document-review#checking-evidence-beyond-the-finding
+
+The Evidence Explorer shows the evidence collected for each risk by page. It distinguishes the pages cited in the assessment from additional material extracted for context. A reviewer can select a page to see what the AI took from it and inspect the original. They can do this for areas where the AI found no issue as well.
+
+## Recording the reviewer’s decision
+
+Risk Assessment Across Long Documents
+Source ID document-review:recording-review-decisions
+Original https://www.henryw.me/#/document-review#recording-review-decisions
+
+When a finding needs judgement, the workspace shows the specific question that remains open and explains what limits the confidence of the assessment. Reviewers can confirm the finding, correct its category or wording, or reject it. A correction keeps the original AI assessment available for comparison and can include a reviewer’s note. The report summary brings those decisions together. It shows which findings were confirmed, corrected or rejected and which are still awaiting review. Staff can complete the review once they have recorded a decision on every finding.
 
 ## AI for IT Operations
 
@@ -1098,7 +1122,7 @@ IT Incident Analysis and Reporting Agent
 Source ID it-incident-analysis:overview
 Original https://www.henryw.me/#/it-incident-analysis
 
-At PwC, I helped build an AI agent that investigates IT service failures and reports its findings in Microsoft Teams. The report explains what went wrong in plain language and what it means for customers and operations. 01 Overview
+At PwC, I designed an AI agent to help IT support teams investigate service disruptions. A monitoring alert triggers the agent to retrieve logs for the affected service and find similar incidents and past fixes. It posts a report in Microsoft Teams explaining the likely impact and what the team should check next. 01 Overview
 
 ## Incident triage for IT support teams
 
