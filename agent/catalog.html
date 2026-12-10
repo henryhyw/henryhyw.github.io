@@ -3,8 +3,8 @@
 <style>body{max-width:78ch;margin:40px auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif;color:#222;background:#fff}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}a{color:#235c9b}</style></head>
 <body><main><h1>Henry&#39;s public source catalogue</h1><pre># Henry&#39;s public source catalogue
 
-Content revision e79a33f92034a587fe789e28875e933ccf23348561adc82db9bdb027aaa819af
-175 sources
+Content revision cf658061c2c62e76190a60ebb4c2cd583581368e09dbb342270d9dba27fddaa2
+178 sources
 
 ## Places I&#39;ve Studied
 
@@ -74,7 +74,7 @@ Source ID experience:pwc
 Original <a href="https://www.henryw.me/#/experience#work-pwc">https://www.henryw.me/#/experience#work-pwc</a>
 Read <a href="https://ask.henryw.me/agent/sources/experience%3Apwc?format=text">https://ask.henryw.me/agent/sources/experience%3Apwc?format=text</a>
 
-At PwC, I design and build AI and data systems for financial-services and public-sector clients. I develop agents and reporting systems around how teams work, and help clients decide where AI fits into their operations and technical architecture. I developed the investigation workflow for an AI agent that helps IT support teams respond to service disruptions.
+At PwC, I design and build AI and data systems for financial-services and public-sector clients. I develop agents and reporting systems around how teams work, and help clients decide where AI fits into their operations and technical architecture. I built a Copilot Studio agent to help IT support teams investigate service disruptions.
 
 ## Research Assistant, Computational Cognition
 
@@ -94,7 +94,7 @@ Source ID experience:hsbc
 Original <a href="https://www.henryw.me/#/experience#work-hsbc">https://www.henryw.me/#/experience#work-hsbc</a>
 Read <a href="https://ask.henryw.me/agent/sources/experience%3Ahsbc?format=text">https://ask.henryw.me/agent/sources/experience%3Ahsbc?format=text</a>
 
-At HSBC, I worked with business specialists, regional product teams, designers and engineers to turn insurance product requirements into banking app configurations that teams could reuse across markets. I also assessed where AI could support insurance and personal banking workflows. I built an Excel/VBA configuration engine that automated banking app setup for 10+ insurance products across 5+ markets.
+At HSBC, I worked with regional business, design and engineering teams on how insurance products are offered through digital channels. I built a tool for configuring insurance products in the banking app, compared product availability across markets and designed an AI-assisted approach to customer acquisition.
 
 ## Customer Experience Design
 
@@ -286,7 +286,7 @@ Read <a href="https://ask.henryw.me/agent/sources/projects%3Aslidepoise?format=t
 
 SlidePoise combines the visual freedom of image generation with an editable PowerPoint workflow. The Agent develops the content, retrieves relevant visual references, icons, logos and native component previews, and explores compositions through image generation. Reconstruction combines the Agent’s interpretation with measurements from the computer-vision library OpenCV to build editable objects.
 
-## IT Incident Analysis and Reporting Agent
+## AI for IT Incident Monitoring and Triage
 
 Builds
 Section projects
@@ -294,7 +294,7 @@ Source ID projects:pwcIncident
 Original <a href="https://www.henryw.me/#/projects?to=pwcIncident">https://www.henryw.me/#/projects?to=pwcIncident</a>
 Read <a href="https://ask.henryw.me/agent/sources/projects%3ApwcIncident?format=text">https://ask.henryw.me/agent/sources/projects%3ApwcIncident?format=text</a>
 
-When an IT service fails, support teams need to determine which systems or users are affected and where to investigate next. At PwC, I built the investigation and reporting workflow for an AI agent triggered by a monitoring alert. The agent retrieves logs for the affected service and time window and searches incident records for similar failures and fixes.
+I built a Copilot Studio agent to help IT support teams investigate service disruptions. It combines live alerts and logs from Dynatrace with relevant historical tickets from ServiceNow. The agent posts likely causes, business impact and recommended checks in Microsoft Teams.
 
 ## Risk Assessment Across Long Documents
 
@@ -304,9 +304,9 @@ Source ID projects:pwcDocumentReview
 Original <a href="https://www.henryw.me/#/projects?to=pwcDocumentReview">https://www.henryw.me/#/projects?to=pwcDocumentReview</a>
 Read <a href="https://ask.henryw.me/agent/sources/projects%3ApwcDocumentReview?format=text">https://ask.henryw.me/agent/sources/projects%3ApwcDocumentReview?format=text</a>
 
-The project helped a public-sector client assess monthly reports of roughly 300 pages. The AI workflow reads the full report and flags potential risks for review. It links each proposed finding to the original pages so reviewers can check the evidence before deciding what to do. Henry translated risk definitions into evidence requirements and decision rules.
+I designed and built an AI workflow to flag potential risks in a public-sector client’s monthly reports, each about 300 pages long. It extracts evidence from every page, then brings together observations from different sections and applies the criteria I defined for each risk. Reviewers can verify each proposed finding against the original pages.
 
-## Insurance Product Configuration Engine
+## Rules Engine for Insurance App Configuration
 
 Builds
 Section projects
@@ -344,7 +344,7 @@ Source ID projects:pwcRag
 Original <a href="https://www.henryw.me/#/projects?to=pwcRag">https://www.henryw.me/#/projects?to=pwcRag</a>
 Read <a href="https://ask.henryw.me/agent/sources/projects%3ApwcRag?format=text">https://ask.henryw.me/agent/sources/projects%3ApwcRag?format=text</a>
 
-The architectural risk appeared before retrieval began. If ingestion separated a passage from the note it refers to or reduced a flowchart to disconnected text, no later ranking or generation step could reliably restore the missing relationship. MinerU rejoined paragraphs and tables across page breaks. Its OCR-based path recovered merged cells but missed nested tables in the tests.
+I evaluated existing document-processing tools against edge cases a client had identified, then designed and tested an ingestion pipeline for an AI assistant answering public enquiries. The pipeline preserves complex tables, flowchart logic, cross-page references and content that spans pages as it divides documents into searchable passages for retrieval-augmented generation (RAG).
 
 ## Stride Support
 
@@ -396,19 +396,19 @@ Read <a href="https://ask.henryw.me/agent/sources/travels%3Aoverview?format=text
 
 Drag to spin · pinch to zoom · tap a point
 
-## Insurance Product Configuration Engine
+## Rules Engine for Insurance App Configuration
 
-Insurance Product Configuration Engine
+Rules Engine for Insurance App Configuration
 Section playbook
 Source ID playbook:overview
 Original <a href="https://www.henryw.me/#/playbook">https://www.henryw.me/#/playbook</a>
 Read <a href="https://ask.henryw.me/agent/sources/playbook%3Aoverview?format=text">https://ask.henryw.me/agent/sources/playbook%3Aoverview?format=text</a>
 
-Mapping insurance requirements to the app’s screens and fields At HSBC , I built an Excel/VBA tool that determines which screens and fields a banking app needs for each insurance product. The team can enter a product’s specifications, generate its configuration and update the shared rules as products and requirements change. 00 Context
+Mapping insurance requirements to the app’s screens and fields At HSBC , I built an Excel/VBA rules engine that determines which screens and fields the banking app needs for each insurance product. Product specifications, reusable interface components and configuration rules are stored in three linked libraries, so teams can maintain each independently and regenerate the configuration when requirements change.
 
 ## Configuring the app for different insurance products
 
-Insurance Product Configuration Engine
+Rules Engine for Insurance App Configuration
 Section playbook
 Source ID playbook:first-the-problem
 Original <a href="https://www.henryw.me/#/playbook#first-the-problem">https://www.henryw.me/#/playbook#first-the-problem</a>
@@ -418,7 +418,7 @@ Across dozens of insurance products in multiple markets, the app needed differen
 
 ## Making the configuration rules reusable
 
-Insurance Product Configuration Engine
+Rules Engine for Insurance App Configuration
 Section playbook
 Source ID playbook:the-idea
 Original <a href="https://www.henryw.me/#/playbook#the-idea">https://www.henryw.me/#/playbook#the-idea</a>
@@ -428,7 +428,7 @@ The required interface depended on combinations of product choices and condition
 
 ## Try the rules on a trip
 
-Insurance Product Configuration Engine
+Rules Engine for Insurance App Configuration
 Section playbook
 Source ID playbook:try-it
 Original <a href="https://www.henryw.me/#/playbook#try-it">https://www.henryw.me/#/playbook#try-it</a>
@@ -438,7 +438,7 @@ Change a trip’s details and trace the result through the highlighted rules to 
 
 ## Automating product configuration
 
-Insurance Product Configuration Engine
+Rules Engine for Insurance App Configuration
 Section playbook
 Source ID playbook:from-the-packing-demo-to-the-production-tool
 Original <a href="https://www.henryw.me/#/playbook#from-the-packing-demo-to-the-production-tool">https://www.henryw.me/#/playbook#from-the-packing-demo-to-the-production-tool</a>
@@ -894,7 +894,7 @@ Source ID ragflow-pipeline:overview
 Original <a href="https://www.henryw.me/#/ragflow-pipeline">https://www.henryw.me/#/ragflow-pipeline</a>
 Read <a href="https://ask.henryw.me/agent/sources/ragflow-pipeline%3Aoverview?format=text">https://ask.henryw.me/agent/sources/ragflow-pipeline%3Aoverview?format=text</a>
 
-Preserving document structure when preparing PDFs for an AI assistant At PwC, I evaluated and combined document-processing tools for an AI assistant that answers public enquiries using a client’s documents.
+Preserving document structure when preparing PDFs for an AI assistant I evaluated existing document-processing tools against edge cases a client had identified, then designed and tested an ingestion pipeline for an AI assistant answering public enquiries.
 
 ## Understanding what the client needed
 
@@ -904,7 +904,7 @@ Source ID ragflow-pipeline:understanding-the-client-requirements
 Original <a href="https://www.henryw.me/#/ragflow-pipeline#understanding-the-client-requirements">https://www.henryw.me/#/ragflow-pipeline#understanding-the-client-requirements</a>
 Read <a href="https://ask.henryw.me/agent/sources/ragflow-pipeline%3Aunderstanding-the-client-requirements?format=text">https://ask.henryw.me/agent/sources/ragflow-pipeline%3Aunderstanding-the-client-requirements?format=text</a>
 
-The assistant would find relevant passages in the client’s documents and give them to a language model to help answer a question, an approach known as retrieval-augmented generation (RAG). My task was to prepare the documents for that process. The requirements covered paragraphs and tables continuing across pages, complex table structures, references to distant notes and remarks, and flowcharts stored as images.
+The client was developing an AI assistant that would search its documents for relevant passages and give those passages to a language model to answer public enquiries. The client identified four cases that were difficult to handle.
 
 ## Keeping a paragraph or table together across pages
 
@@ -954,7 +954,7 @@ Source ID ragflow-pipeline:what-i-tested-before-recommending-it
 Original <a href="https://www.henryw.me/#/ragflow-pipeline#what-i-tested-before-recommending-it">https://www.henryw.me/#/ragflow-pipeline#what-i-tested-before-recommending-it</a>
 Read <a href="https://ask.henryw.me/agent/sources/ragflow-pipeline%3Awhat-i-tested-before-recommending-it?format=text">https://ask.henryw.me/agent/sources/ragflow-pipeline%3Awhat-i-tested-before-recommending-it?format=text</a>
 
-The recommended architecture combined MinerU with its built-in VLM, a post-parsing reference linker, and LlamaIndex. Parsing recovered document continuity and represented tables and diagrams in structured text. The linker attached referenced notes and remarks before LlamaIndex formed chunks for retrieval.
+In the pipeline I recommended, MinerU rejoins content that spans pages and uses its built-in vision-language model to represent tables as HTML and flowcharts as Mermaid. A custom linker attaches notes to the passages that cite them before LlamaIndex splits and indexes the document. The passage and its note can then be retrieved together, even when the question only matches the wording of the passage.
 
 ## Judging the whole solution
 
@@ -974,7 +974,7 @@ Source ID document-review:overview
 Original <a href="https://www.henryw.me/#/document-review">https://www.henryw.me/#/document-review</a>
 Read <a href="https://ask.henryw.me/agent/sources/document-review%3Aoverview?format=text">https://ask.henryw.me/agent/sources/document-review%3Aoverview?format=text</a>
 
-AI-assisted risk review of monthly reports At PwC, I designed and built an AI workflow to flag potential risks in a public-sector client’s monthly reports, each about 300 pages long. It extracts evidence from every page, then brings together observations from different sections and applies the criteria I defined for each risk. Reviewers can verify each proposed finding against the original pages. 01 Overview
+AI-assisted risk review of monthly reports I designed and built an AI workflow to flag potential risks in a public-sector client’s monthly reports, each about 300 pages long. It extracts evidence from every page, then brings together observations from different sections and applies the criteria I defined for each risk. Reviewers can verify each proposed finding against the original pages. 01 Overview
 
 ## Flagging risks in monthly reports
 
@@ -1196,19 +1196,19 @@ Read <a href="https://ask.henryw.me/agent/sources/ai-it-operations%3Awhere-judge
 
 Across both workflow designs, I approached automation at the level of individual decisions within a task. Researching a question, proposing an update, accepting the guidance and applying the change each require different information and judgement.
 
-## IT Incident Analysis and Reporting Agent
+## AI for IT Incident Monitoring and Triage
 
-IT Incident Analysis and Reporting Agent
+AI for IT Incident Monitoring and Triage
 Section it-incident-analysis
 Source ID it-incident-analysis:overview
 Original <a href="https://www.henryw.me/#/it-incident-analysis">https://www.henryw.me/#/it-incident-analysis</a>
 Read <a href="https://ask.henryw.me/agent/sources/it-incident-analysis%3Aoverview?format=text">https://ask.henryw.me/agent/sources/it-incident-analysis%3Aoverview?format=text</a>
 
-At PwC, I designed an AI agent to help IT support teams investigate service disruptions. A monitoring alert triggers the agent to retrieve logs for the affected service and find similar incidents and past fixes. It posts a report in Microsoft Teams explaining the likely impact and what the team should check next. 01 Overview
+I built a Copilot Studio agent to help IT support teams investigate service disruptions. It combines live alerts and logs from Dynatrace with relevant historical tickets from ServiceNow. The agent posts likely causes, business impact and recommended checks in Microsoft Teams.
 
 ## Incident triage for IT support teams
 
-IT Incident Analysis and Reporting Agent
+AI for IT Incident Monitoring and Triage
 Section it-incident-analysis
 Source ID it-incident-analysis:incident-business-impact
 Original <a href="https://www.henryw.me/#/it-incident-analysis#incident-business-impact">https://www.henryw.me/#/it-incident-analysis#incident-business-impact</a>
@@ -1218,7 +1218,7 @@ When an IT service fails, support staff spend time matching alerts to logs and i
 
 ## The investigation and reporting workflow
 
-IT Incident Analysis and Reporting Agent
+AI for IT Incident Monitoring and Triage
 Section it-incident-analysis
 Source ID it-incident-analysis:incident-evidence
 Original <a href="https://www.henryw.me/#/it-incident-analysis#incident-evidence">https://www.henryw.me/#/it-incident-analysis#incident-evidence</a>
@@ -1228,7 +1228,7 @@ We designed the workflow for multiple observability platforms, including Next-Sy
 
 ## Retrieving correlated logs
 
-IT Incident Analysis and Reporting Agent
+AI for IT Incident Monitoring and Triage
 Section it-incident-analysis
 Source ID it-incident-analysis:investigating-dynatrace-alerts
 Original <a href="https://www.henryw.me/#/it-incident-analysis#investigating-dynatrace-alerts">https://www.henryw.me/#/it-incident-analysis#investigating-dynatrace-alerts</a>
@@ -1238,7 +1238,7 @@ The agent opens the alert in Dynatrace through the Model Context Protocol (MCP),
 
 ## Finding similar incidents
 
-IT Incident Analysis and Reporting Agent
+AI for IT Incident Monitoring and Triage
 Section it-incident-analysis
 Source ID it-incident-analysis:matching-historical-incidents
 Original <a href="https://www.henryw.me/#/it-incident-analysis#matching-historical-incidents">https://www.henryw.me/#/it-incident-analysis#matching-historical-incidents</a>
@@ -1248,13 +1248,13 @@ Past tickets can describe the same failure in different words. I designed three 
 
 ## The incident report
 
-IT Incident Analysis and Reporting Agent
+AI for IT Incident Monitoring and Triage
 Section it-incident-analysis
 Source ID it-incident-analysis:reporting-evidence-and-next-steps
 Original <a href="https://www.henryw.me/#/it-incident-analysis#reporting-evidence-and-next-steps">https://www.henryw.me/#/it-incident-analysis#reporting-evidence-and-next-steps</a>
 Read <a href="https://ask.henryw.me/agent/sources/it-incident-analysis%3Areporting-evidence-and-next-steps?format=text">https://ask.henryw.me/agent/sources/it-incident-analysis%3Areporting-evidence-and-next-steps?format=text</a>
 
-The report explains what failed, what that means for customers or day-to-day operations and what the IT team should check next. When the search finds a similar incident, the report includes what happened and what fixed it. Our team estimated a 40% reduction in end-to-end handling time compared with manual work in the demo scenarios.
+The report explains what failed, what that means for customers or day-to-day operations and what the IT team should check next. When the search finds a similar incident, the report includes what happened and what fixed it.
 
 ## Fragments
 
@@ -1576,15 +1576,45 @@ Read <a href="https://ask.henryw.me/agent/sources/cv%3Aeducation?format=text">ht
 
 University of Hong Kong Sep 2022 – Present BASc in Applied Artificial Intelligence Coursework across machine learning, deep learning, data science, algorithms, and the mathematics behind them. Dean’s Honours List, C. V. Starr Scholarship, Student Peer Advisor, and Staff–Student Consultative Committee representative.
 
-## Experience
+## Cloud, Data &amp; AI Consulting Intern
 
 CV
 Section cv
-Source ID cv:experience
-Original <a href="https://www.henryw.me/#/cv#experience">https://www.henryw.me/#/cv#experience</a>
-Read <a href="https://ask.henryw.me/agent/sources/cv%3Aexperience?format=text">https://ask.henryw.me/agent/sources/cv%3Aexperience?format=text</a>
+Source ID cv:cv-pwc
+Original <a href="https://www.henryw.me/#/cv#cv-pwc">https://www.henryw.me/#/cv#cv-pwc</a>
+Read <a href="https://ask.henryw.me/agent/sources/cv%3Acv-pwc?format=text">https://ask.henryw.me/agent/sources/cv%3Acv-pwc?format=text</a>
 
-Cloud, Data &amp; AI Consulting Intern Jul 2026 – Dec 2026 PwC, Hong Kong Developed 5+ AI agents and workflows for financial-services and public-sector clients using retrieval-augmented generation (RAG) and integrations through the Model Context Protocol (MCP) and APIs. Integrated enterprise data in SQL and designed reusable models for Power BI reporting.
+Jul 2026 – Dec 2026 PwC, Hong Kong Marketing Data Integration and Dashboard Development. Built Databricks SQL models that integrated 100,000+ records from 20+ tables and delivered 50+ fields for an insurer’s monthly Power BI dashboard. Traced DAX measures to their source tables, proposed revisions, reconciled results against prior reports and designed tests for filter interactions.
+
+## Research Assistant, Computational Cognition
+
+CV
+Section cv
+Source ID cv:cv-hku-research
+Original <a href="https://www.henryw.me/#/cv#cv-hku-research">https://www.henryw.me/#/cv#cv-hku-research</a>
+Read <a href="https://ask.henryw.me/agent/sources/cv%3Acv-hku-research?format=text">https://ask.henryw.me/agent/sources/cv%3Acv-hku-research?format=text</a>
+
+May 2024 – Jun 2026 Speech, Language &amp; Reading Lab, HKU Analysed children’s Chinese character reading data and validated neural models of pronunciation learning. Built computational models of knowledge representation and transfer. Simulated learners’ responses to find which experiments could distinguish competing models.
+
+## Digital Transformation Intern
+
+CV
+Section cv
+Source ID cv:cv-hsbc
+Original <a href="https://www.henryw.me/#/cv#cv-hsbc">https://www.henryw.me/#/cv#cv-hsbc</a>
+Read <a href="https://ask.henryw.me/agent/sources/cv%3Acv-hsbc?format=text">https://ask.henryw.me/agent/sources/cv%3Acv-hsbc?format=text</a>
+
+Jul 2024 – Dec 2024 HSBC, Hong Kong Rules Engine for Insurance App Configuration . Built an Excel/VBA tool that turns product specifications into the required screens and fields. Organised specifications, reusable UI components and configuration rules into three linked libraries so teams could maintain each independently. Cross-Market Insurance Product and Distribution Mapping.
+
+## Customer Experience Design
+
+CV
+Section cv
+Source ID cv:cv-kiwiview
+Original <a href="https://www.henryw.me/#/cv#cv-kiwiview">https://www.henryw.me/#/cv#cv-kiwiview</a>
+Read <a href="https://ask.henryw.me/agent/sources/cv%3Acv-kiwiview?format=text">https://ask.henryw.me/agent/sources/cv%3Acv-kiwiview?format=text</a>
+
+Jun 2023 – Dec 2023 KiwiView International Limited, New Zealand Helped plan itineraries and group activities for travel and study tours, including local excursions for golf tour groups. Designed digital content and branded materials to introduce the programmes to prospective participants.
 
 ## Publications
 
@@ -1604,7 +1634,7 @@ Source ID cv:projects
 Original <a href="https://www.henryw.me/#/cv#projects">https://www.henryw.me/#/cv#projects</a>
 Read <a href="https://ask.henryw.me/agent/sources/cv%3Aprojects?format=text">https://ask.henryw.me/agent/sources/cv%3Aprojects?format=text</a>
 
-Marketing Data Integration and Dashboard Development Nov 2026 – Dec 2026 PwC Built reusable Databricks SQL models that integrated 100,000+ records from 20+ source tables for an insurer’s monthly Power BI dashboard. Reconciled inconsistent keys and definitions across campaigns, journeys and channels so the team could analyse funnel and sales performance.
+AI × Self - Interactive Personal Archive Jun 2026 – Present Personal Built hybrid Search and retrieval-augmented Ask so visitors can find original material and ask questions about my work, ideas and experiences. Developed a system that selects sources and interactive components to compose a View around a visitor’s question. Each View is available as an illustrated article and a 3D exhibition.
 
 ## About Me
 
