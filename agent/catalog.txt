@@ -1,6 +1,6 @@
 # Henry's public source catalogue
 
-Content revision db390309c18cd56cafd16982fea82298cfd0edb8ea427e6aee3743048305dccc
+Content revision 6350551bfa77f194175668e967599c3bf7c2c684504f829f6899207c0ded026f
 178 sources
 
 ## Places I've Studied
@@ -203,16 +203,6 @@ Read https://ask.henryw.me/agent/sources/research%3Abright?format=text
 
 Finding a useful document can depend on first understanding what a problem requires. We developed BRIGHT to evaluate this reasoning-intensive retrieval, using 1,384 real queries across domains including economics, psychology, mathematics and coding. I contributed biology and psychology data and reproduced programming examples to work through the questions and the material needed to answer them.
 
-## The Resolving Power of Transfer Experiments: When Can Designs Distinguish Accounts of Generalization?
-
-Research
-Section research
-Source ID research:transfer
-Original https://www.henryw.me/#/research#transfer
-Read https://ask.henryw.me/agent/sources/research%3Atransfer?format=text
-
-We developed a framework that links models of human generalisation to the design of experiments. I construct models by varying both how a learner represents information and how the learner uses it to respond. The same representation can support rule application, comparison with a category prototype or retrieval of remembered examples.
-
 ## Divergent Relationships Between Effort and Success in Human and AI Reasoning
 
 Research
@@ -222,6 +212,16 @@ Original https://www.henryw.me/#/research#humansDisengage
 Read https://ask.henryw.me/agent/sources/research%3AhumansDisengage?format=text
 
 Earlier work found that problems people took longer to answer also tended to elicit longer reasoning from language models. I asked whether people and models showed the same difference in effort between right and wrong answers to the same problem. I compared human and model responses to puzzles from the Abstraction and Reasoning Corpus (ARC), where solvers infer a rule from worked examples and apply it to a new grid.
+
+## The Resolving Power of Transfer Experiments: When Can Designs Distinguish Accounts of Generalization?
+
+Research
+Section research
+Source ID research:transfer
+Original https://www.henryw.me/#/research#transfer
+Read https://ask.henryw.me/agent/sources/research%3Atransfer?format=text
+
+We developed a framework that links models of human generalisation to the design of experiments. I construct models by varying both how a learner represents information and how the learner uses it to respond. The same representation can support rule application, comparison with a category prototype or retrieval of remembered examples.
 
 ## Early Epistemic Settlement in AI-Assisted Writing
 

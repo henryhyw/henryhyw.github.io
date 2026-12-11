@@ -549,6 +549,64 @@
   },
   {
     "id": 20,
+    "source_id": "research:humansDisengage",
+    "route": "/research",
+    "page": "Research",
+    "title": "Divergent Relationships Between Effort and Success in Human and AI Reasoning",
+    "anchor": "humansDisengage",
+    "description": "Earlier work found that problems people took longer to answer also tended to elicit longer reasoning from language models. I asked whether people and models showed the same difference in effort between right and wrong answers to the same problem. I compared human and model responses to puzzles from the Abstraction and Reasoning Corpus (ARC), where solvers infer a rule from worked examples and apply it to a new grid.",
+    "body": "Earlier work found that problems people took longer to answer also tended to elicit longer reasoning from language models. I asked whether people and models showed the same difference in effort between right and wrong answers to the same problem. I compared human and model responses to puzzles from the Abstraction and Reasoning Corpus (ARC), where solvers infer a rule from worked examples and apply it to a new grid. After accounting for usual response speed, people took about as long to submit wrong answers as right ones. DeepSeek-R1 used 16% more reasoning tokens on wrong answers. People’s editor logs showed fewer changes when they entered wrong answers. In the reasoning traces, models spent more tokens rechecking rules they had already found to conflict with an example. Different accounts of reasoning can predict the same accuracy and overall effort. A cognitive model needs to explain how a solver arrives at a decision, how much work the chosen response takes to produce and whether further checking leads the solver to revise that decision.",
+    "parts": [
+      "Earlier work found that problems people took longer to answer also tended to elicit longer reasoning from language models. I asked whether people and models showed the same difference in effort between right and wrong answers to the same problem. I compared human and model responses to puzzles from the Abstraction and Reasoning Corpus (ARC), where solvers infer a rule from worked examples and apply it to a new grid. After accounting for usual response speed, people took about as long to submit wrong answers as right ones. DeepSeek-R1 used 16% more reasoning tokens on wrong answers. People’s editor logs showed fewer changes when they entered wrong answers. In the reasoning traces, models spent more tokens rechecking rules they had already found to conflict with an example. Different accounts of reasoning can predict the same accuracy and overall effort.",
+      "A cognitive model needs to explain how a solver arrives at a decision, how much work the chosen response takes to produce and whether further checking leads the solver to revise that decision."
+    ],
+    "view_kind": "publication",
+    "presentations": [
+      "cite",
+      "component"
+    ],
+    "priority": 5,
+    "media": [
+      {
+        "src": "/assets/img/research/disengage-20261212/task-and-cost.svg",
+        "label": "The task and effort by puzzle",
+        "caption": "An example of how solvers infer a rule from worked grids, alongside the relationship between human response time and DeepSeek-R1’s reasoning length across puzzles."
+      },
+      {
+        "src": "/assets/img/research/disengage-20261212/effort-and-success.svg",
+        "label": "Effort on wrong and right answers",
+        "caption": "Wrong and right answers are compared within the same puzzle. The lower panels show how this difference varies with human solve rates."
+      },
+      {
+        "src": "/assets/img/research/disengage-20261212/reasoning-process.svg",
+        "label": "Answer construction and rule checking",
+        "caption": "In the comparison across three models, fewer human edits and more model checks accounted for about a quarter of the effort gap at grid completion."
+      },
+      {
+        "src": "/assets/img/research/disengage-20261212/paired-frame-errors.svg",
+        "label": "Two ways to get an answer wrong",
+        "caption": "On the same puzzle, a participant submitted a grid that differed from their correct stated rule. DeepSeek-R1 submitted a grid predicted by a rule that still conflicted with a worked example."
+      }
+    ],
+    "component_description": "The original Research entry for “Divergent Relationships Between Effort and Success in Human and AI Reasoning”, including its publication details, full explanation, and research figures where available.",
+    "narrative_guidance": "State the research contribution that answers the visitor and explain what the complete Research component adds as source evidence.",
+    "entity": {
+      "kind": "publication",
+      "id": "humansDisengage",
+      "period": "January 2026 - May 2026",
+      "status": "",
+      "authors": "Han-yu Wang",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.26502"
+        }
+      ]
+    },
+    "selected": true
+  },
+  {
+    "id": 21,
     "source_id": "research:transfer",
     "route": "/research",
     "page": "Research",
@@ -602,43 +660,6 @@
           "url": "https://huggingface.co/spaces/project-tide/tide-audit",
           "presentation": "resource",
           "iconSrc": "/assets/img/huggingface.svg"
-        }
-      ]
-    },
-    "selected": true
-  },
-  {
-    "id": 21,
-    "source_id": "research:humansDisengage",
-    "route": "/research",
-    "page": "Research",
-    "title": "Divergent Relationships Between Effort and Success in Human and AI Reasoning",
-    "anchor": "humansDisengage",
-    "description": "Earlier work found that problems people took longer to answer also tended to elicit longer reasoning from language models. I asked whether people and models showed the same difference in effort between right and wrong answers to the same problem. I compared human and model responses to puzzles from the Abstraction and Reasoning Corpus (ARC), where solvers infer a rule from worked examples and apply it to a new grid.",
-    "body": "Earlier work found that problems people took longer to answer also tended to elicit longer reasoning from language models. I asked whether people and models showed the same difference in effort between right and wrong answers to the same problem. I compared human and model responses to puzzles from the Abstraction and Reasoning Corpus (ARC), where solvers infer a rule from worked examples and apply it to a new grid. After accounting for usual response speed, people took about as long to submit wrong answers as right ones. DeepSeek-R1 used 16% more reasoning tokens on wrong answers. People’s editor logs showed fewer changes when they entered wrong answers. In the reasoning traces, models spent more tokens rechecking rules they had already found to conflict with an example. Different accounts of reasoning can predict the same accuracy and overall effort. A cognitive model needs to explain how a solver arrives at a decision, how much work the chosen response takes to produce and whether further checking leads the solver to revise that decision.",
-    "parts": [
-      "Earlier work found that problems people took longer to answer also tended to elicit longer reasoning from language models. I asked whether people and models showed the same difference in effort between right and wrong answers to the same problem. I compared human and model responses to puzzles from the Abstraction and Reasoning Corpus (ARC), where solvers infer a rule from worked examples and apply it to a new grid. After accounting for usual response speed, people took about as long to submit wrong answers as right ones. DeepSeek-R1 used 16% more reasoning tokens on wrong answers. People’s editor logs showed fewer changes when they entered wrong answers. In the reasoning traces, models spent more tokens rechecking rules they had already found to conflict with an example. Different accounts of reasoning can predict the same accuracy and overall effort.",
-      "A cognitive model needs to explain how a solver arrives at a decision, how much work the chosen response takes to produce and whether further checking leads the solver to revise that decision."
-    ],
-    "view_kind": "publication",
-    "presentations": [
-      "cite",
-      "component"
-    ],
-    "priority": 5,
-    "media": [],
-    "component_description": "The original Research entry for “Divergent Relationships Between Effort and Success in Human and AI Reasoning”, including its publication details, full explanation, and research figures where available.",
-    "narrative_guidance": "State the research contribution that answers the visitor and explain what the complete Research component adds as source evidence.",
-    "entity": {
-      "kind": "publication",
-      "id": "humansDisengage",
-      "period": "January 2026 - May 2026",
-      "status": "",
-      "authors": "Han-yu Wang",
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2606.26502"
         }
       ]
     },
