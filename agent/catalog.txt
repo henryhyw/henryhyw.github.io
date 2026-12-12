@@ -1,7 +1,7 @@
 # Henry's public source catalogue
 
-Content revision 5c571008dea6efe6dc55887bccbc076477f7d103113ad6f497a10d563e357942
-178 sources
+Content revision c4ca0f8e50b38ca9e8c385c81a9eb55a4f26b2c0a6881a88050e4c061930d81b
+182 sources
 
 ## Places I've Studied
 
@@ -21,7 +21,7 @@ Source ID education:the-university-of-hong-kong
 Original https://www.henryw.me/#/education#the-university-of-hong-kong
 Read https://ask.henryw.me/agent/sources/education%3Athe-university-of-hong-kong?format=text
 
-September 2022 - Present The University of Hong Kong Bachelor of Arts and Sciences in Applied Artificial Intelligence I'm a fourth-year student at the University of Hong Kong , majoring in Applied Artificial Intelligence . My coursework spans machine learning, deep learning, data science, algorithms, software engineering, probability, statistics, linear algebra, and multivariable calculus.
+September 2022 - Present The University of Hong Kong Bachelor of Arts and Sciences in Applied Artificial Intelligence I'm a fourth-year student at the University of Hong Kong , majoring in Applied Artificial Intelligence . My coursework spans calculus, linear algebra, probability and statistics, data structures and algorithms, machine learning, software engineering, data science, and corporate finance.
 
 ## The University of Melbourne
 
@@ -31,7 +31,7 @@ Source ID education:the-university-of-melbourne
 Original https://www.henryw.me/#/education#the-university-of-melbourne
 Read https://ask.henryw.me/agent/sources/education%3Athe-university-of-melbourne?format=text
 
-February 2025 - June 2025 The University of Melbourne Semester Exchange I spent one semester at The University of Melbourne through the HKU Worldwide Student Exchange Programme. Relevant coursework: Optimisation, Machine Learning, and Principles of Finance.
+February 2025 - June 2025 The University of Melbourne Semester Exchange I spent one semester at The University of Melbourne through the HKU Worldwide Student Exchange Programme. I took courses in optimisation, machine learning and principles of finance.
 
 ## Shanghai High School International Division
 
@@ -71,7 +71,7 @@ Source ID experience:pwc
 Original https://www.henryw.me/#/experience#work-pwc
 Read https://ask.henryw.me/agent/sources/experience%3Apwc?format=text
 
-At PwC, I design and build AI and data systems for financial-services and public-sector clients. I develop agents and reporting systems around how teams work, and help clients decide where AI fits into their operations and technical architecture. I built a Copilot Studio agent to help IT support teams investigate service disruptions.
+I work with financial institutions and public-sector organisations on AI and data projects, developing AI workflows and data models and assessing adoption strategies for emerging technologies. I built a Copilot Studio agent to help IT support teams investigate service disruptions. It combines live alerts and logs from Dynatrace with relevant historical tickets from ServiceNow.
 
 ## Research Assistant, Computational Cognition
 
@@ -81,7 +81,7 @@ Source ID experience:slr
 Original https://www.henryw.me/#/experience#work-slr
 Read https://ask.henryw.me/agent/sources/experience%3Aslr?format=text
 
-I worked with Dr. Stephen Lee on computational models of human learning and cognition, studying how people form knowledge through experience and how learned representations support behaviour across tasks and situations. I developed computational models to examine possible cognitive processes behind experimental results. My work included generalisation, transfer, and explicit and implicit learning.
+At the Speech, Language and Reading Lab, I built computational models of human cognition to study how people acquire and organise knowledge, and how they use it in unfamiliar tasks. I used Python to compare children’s reading accuracy on individual trials across exposure-only, explicit-instruction and control groups.
 
 ## Digital Transformation Intern
 
@@ -91,7 +91,7 @@ Source ID experience:hsbc
 Original https://www.henryw.me/#/experience#work-hsbc
 Read https://ask.henryw.me/agent/sources/experience%3Ahsbc?format=text
 
-At HSBC, I worked with regional business, design and engineering teams on how insurance products are offered through digital channels. I built a tool for configuring insurance products in the banking app, compared product availability across markets and designed an AI-assisted approach to customer acquisition.
+I worked on digital transformation for insurance and personal banking, helping business, design and engineering teams translate product requirements into systems they could use across markets. At HSBC, I built an Excel/VBA rules engine that determines which screens and fields the banking app needs for each insurance product.
 
 ## Customer Experience Design
 
@@ -101,7 +101,7 @@ Source ID experience:kiwiview
 Original https://www.henryw.me/#/experience#work-kiwiview
 Read https://ask.henryw.me/agent/sources/experience%3Akiwiview?format=text
 
-At KiwiView, I helped plan activities for visiting groups and designed materials to introduce the company’s travel and study-tour programmes to prospective participants. I helped plan itineraries for visiting groups. For golf tours, that included local excursions alongside time on the course. I designed digital content and branded materials that showed prospective participants what the programmes offered.
+I supported KiwiView’s travel and study-tour programmes through itinerary planning and promotional design. I helped plan itineraries for visiting groups. For golf tours, that included local excursions alongside time on the course. I designed digital content and branded materials that showed prospective participants what the programmes offered.
 
 ## How AI changes the course of writing
 
@@ -293,7 +293,7 @@ Read https://ask.henryw.me/agent/sources/projects%3ApwcIncident?format=text
 
 I built a Copilot Studio agent to help IT support teams investigate service disruptions. It combines live alerts and logs from Dynatrace with relevant historical tickets from ServiceNow. The agent posts likely causes, business impact and recommended checks in Microsoft Teams.
 
-## Risk Assessment Across Long Documents
+## AI-Assisted Risk Review of Long Reports
 
 Builds
 Section projects
@@ -331,7 +331,7 @@ Source ID projects:scrollytelling
 Original https://www.henryw.me/#/projects?to=scrollytelling
 Read https://ask.henryw.me/agent/sources/projects%3Ascrollytelling?format=text
 
-For a course presentation about the electricity and water demands of AI infrastructure, I built a web narrative whose charts develop as the reader scrolls. Figures stay in view while the explanation introduces new relationships. A shared scene schema and reusable D3 renderers separate the presentation’s content from the code that draws it.
+For a course presentation about the electricity and water demands of AI infrastructure, I built a web narrative whose charts develop as the reader scrolls. Figures stay in view while the explanation introduces new relationships. A shared scene schema defines the text, figure type and display settings for each step.
 
 ## A Structure-Preserving RAG Ingestion Pipeline
 
@@ -561,7 +561,7 @@ Source ID stride:matching-language-to-the-support-domain
 Original https://www.henryw.me/#/stride#matching-language-to-the-support-domain
 Read https://ask.henryw.me/agent/sources/stride%3Amatching-language-to-the-support-domain?format=text
 
-Product names and policy terms can be useful exact matches, while a customer’s description of what they need may use quite different words. We combined BM25, which ranks word matches, with BGE embeddings, numerical representations that capture related meaning. Product and policy search normalise and blend the two scores, making the balance between wording and meaning adjustable.
+Product names and policy terms can be useful exact matches, while a customer’s description of what they need may use quite different words. We combined BM25, which ranks word matches, with BGE embeddings, numerical representations that capture related meaning. Product and policy search normalise the BM25 and embedding similarity scores and combine them with adjustable weights.
 
 ## Dealtracker
 
@@ -963,9 +963,9 @@ Read https://ask.henryw.me/agent/sources/ragflow-pipeline%3Ajudging-the-whole-so
 
 Part of my role was deciding what would count as meeting a requirement. “Support complex tables” leaves several possibilities open. A tool might reproduce a table’s appearance, recover its hierarchy, or make that hierarchy available to the model answering a question. The client’s purpose determines which of these matters.
 
-## Risk Assessment Across Long Documents
+## AI-Assisted Risk Review of Long Reports
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:overview
 Original https://www.henryw.me/#/document-review
@@ -975,7 +975,7 @@ AI-assisted risk review of monthly reports I designed and built an AI workflow t
 
 ## Flagging risks in monthly reports
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:prepare-the-evidence-for-a-decision
 Original https://www.henryw.me/#/document-review#prepare-the-evidence-for-a-decision
@@ -985,7 +985,7 @@ The client’s reviewers had to check each monthly report for more than five cat
 
 ## Full-report reading and risk assessment
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:full-report-reading-and-risk-assessment
 Original https://www.henryw.me/#/document-review#full-report-reading-and-risk-assessment
@@ -995,7 +995,7 @@ I used the client’s risk definitions to decide what the AI should look for in 
 
 ## What to collect and how to assess it
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:designing-around-delivery-constraints
 Original https://www.henryw.me/#/document-review#designing-around-delivery-constraints
@@ -1005,7 +1005,7 @@ I translated each risk definition into evidence requirements and decision rules.
 
 ## What an evidence record preserves
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:designing-reusable-evidence-records
 Original https://www.henryw.me/#/document-review#designing-reusable-evidence-records
@@ -1015,7 +1015,7 @@ I used the table of contents and verified headings to group related pages. Each 
 
 ## How evidence becomes a finding
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:reusing-evidence-across-assessments
 Original https://www.henryw.me/#/document-review#reusing-evidence-across-assessments
@@ -1025,7 +1025,7 @@ Once evidence has been collected from across the report, the model assesses each
 
 ## Processing a report in parallel
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:implementing-the-review-workflow
 Original https://www.henryw.me/#/document-review#implementing-the-review-workflow
@@ -1035,7 +1035,7 @@ Groups of pages are read in parallel during extraction. Once the ledger is compl
 
 ## Reviewing a finding against the original report
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:reviewing-findings-against-the-source
 Original https://www.henryw.me/#/document-review#reviewing-findings-against-the-source
@@ -1045,17 +1045,17 @@ The review workspace presents the AI’s assessment as a list of findings. I org
 
 ## Checking what else the report says
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:checking-evidence-beyond-the-finding
 Original https://www.henryw.me/#/document-review#checking-evidence-beyond-the-finding
 Read https://ask.henryw.me/agent/sources/document-review%3Achecking-evidence-beyond-the-finding?format=text
 
-The Evidence Explorer shows the evidence collected for each risk by page. It distinguishes the pages cited in the assessment from additional material extracted for context. A reviewer can select a page to see what the AI took from it and inspect the original. They can do this for areas where the AI found no issue as well.
+The Evidence Explorer shows the evidence collected for each risk by page. It distinguishes the pages cited in the assessment from additional material extracted for context. Reviewers can select a page to inspect the extracted evidence alongside the original report, including pages where the assessment flagged no issue.
 
 ## Recording the reviewer’s decision
 
-Risk Assessment Across Long Documents
+AI-Assisted Risk Review of Long Reports
 Section document-review
 Source ID document-review:recording-review-decisions
 Original https://www.henryw.me/#/document-review#recording-review-decisions
@@ -1121,7 +1121,7 @@ Source ID ai-it-operations:what-happens-when-the-guidance-changes
 Original https://www.henryw.me/#/ai-it-operations#what-happens-when-the-guidance-changes
 Read https://ask.henryw.me/agent/sources/ai-it-operations%3Awhat-happens-when-the-guidance-changes?format=text
 
-Adding a document to the knowledge base creates an ongoing maintenance task. The vendor may revise its instructions while the assistant still draws on the earlier copy. To check for those changes, the system needs to know where each document came from. I designed the source record to retain the original URL so the workflow could revisit it later.
+Adding a document to the knowledge base creates an ongoing maintenance task. The vendor may revise its instructions while the assistant still draws on the earlier copy. I designed each source record to retain the original URL so the workflow could revisit the vendor’s page and detect revisions. The ingestion pipeline extracts document text and splits it into chunks for retrieval.
 
 ## Processing and maintaining source material
 
@@ -1221,7 +1221,7 @@ Source ID it-incident-analysis:incident-evidence
 Original https://www.henryw.me/#/it-incident-analysis#incident-evidence
 Read https://ask.henryw.me/agent/sources/it-incident-analysis%3Aincident-evidence?format=text
 
-We designed the workflow for multiple observability platforms, including Next-Sync and Azure Monitor. Dynatrace was the monitoring entry point for the proof of concept. When a monitored metric crosses a preset threshold, Dynatrace raises an alert and passes the problem ID to Copilot Studio. The agent retrieves the alert and related logs, then uses both to find similar incidents in ServiceNow.
+We designed the workflow for multiple observability platforms, including Next-Sync and Azure Monitor. Dynatrace was the monitoring entry point for the proof of concept. When a monitored metric crosses a preset threshold, Dynatrace raises an alert and passes the problem ID to Copilot Studio.
 
 ## Retrieving correlated logs
 
@@ -1561,7 +1561,7 @@ Source ID cv:profile
 Original https://www.henryw.me/#/cv#profile
 Read https://ask.henryw.me/agent/sources/cv%3Aprofile?format=text
 
-Fourth-year Applied Artificial Intelligence student at the University of Hong Kong. I’m interested in how people form and use knowledge, how representations and internal processes support behaviour in AI systems, and how learning and thinking change when people work with AI.
+I’m an Applied Artificial Intelligence student at the University of Hong Kong. I enjoy building AI systems that help people make sense of complex information and use it to make better decisions. My research at HKU uses computational models to study how people learn from experience and draw on what they know in unfamiliar situations.
 
 ## Education
 
@@ -1571,7 +1571,7 @@ Source ID cv:education
 Original https://www.henryw.me/#/cv#education
 Read https://ask.henryw.me/agent/sources/cv%3Aeducation?format=text
 
-University of Hong Kong Sep 2022 – Present BASc in Applied Artificial Intelligence Coursework across machine learning, deep learning, data science, algorithms, and the mathematics behind them. Dean’s Honours List, C. V. Starr Scholarship, Student Peer Advisor, and Staff–Student Consultative Committee representative.
+University of Hong Kong Sep 2022 – Present BASc in Applied Artificial Intelligence Coursework. Machine learning, deep learning, data science, algorithms, and the mathematics behind them. Honours and Service. Dean’s Honours List, C. V. Starr Scholarship, Student Peer Advisor, and Staff–Student Consultative Committee representative.
 
 ## Cloud, Data & AI Consulting Intern
 
@@ -1581,7 +1581,7 @@ Source ID cv:cv-pwc
 Original https://www.henryw.me/#/cv#cv-pwc
 Read https://ask.henryw.me/agent/sources/cv%3Acv-pwc?format=text
 
-Jul 2026 – Dec 2026 PwC, Hong Kong Marketing Data Integration and Dashboard Development. Built Databricks SQL models that integrated 100,000+ records from 20+ tables and delivered 50+ fields for an insurer’s monthly Power BI dashboard. Traced DAX measures to their source tables, proposed revisions, reconciled results against prior reports and designed tests for filter interactions.
+Jul 2026 – Dec 2026 PwC, Hong Kong I work with financial institutions and public-sector organisations on AI and data projects, developing AI workflows and data models and assessing adoption strategies for emerging technologies. Marketing Data Integration and Dashboard Development. Developed the data models behind an insurer’s monthly dashboard for tracking conversion and sales across campaigns and channels.
 
 ## Research Assistant, Computational Cognition
 
@@ -1591,7 +1591,7 @@ Source ID cv:cv-hku-research
 Original https://www.henryw.me/#/cv#cv-hku-research
 Read https://ask.henryw.me/agent/sources/cv%3Acv-hku-research?format=text
 
-May 2024 – Jun 2026 Speech, Language & Reading Lab, HKU Analysed children’s Chinese character reading data and validated neural models of pronunciation learning. Built computational models of knowledge representation and transfer. Simulated learners’ responses to find which experiments could distinguish competing models.
+May 2024 – Jun 2026 Speech, Language & Reading Lab, HKU At the Speech, Language and Reading Lab, I built computational models of human cognition to study how people acquire and organise knowledge, and how they use it in unfamiliar tasks. Modelling Implicit and Explicit Statistical Learning in Chinese Reading. Compared children’s reading accuracy across exposure-only, explicit-instruction and control groups.
 
 ## Digital Transformation Intern
 
@@ -1601,7 +1601,7 @@ Source ID cv:cv-hsbc
 Original https://www.henryw.me/#/cv#cv-hsbc
 Read https://ask.henryw.me/agent/sources/cv%3Acv-hsbc?format=text
 
-Jul 2024 – Dec 2024 HSBC, Hong Kong UI Configuration Engine for Digital Products . Built an Excel/VBA tool that turns product specifications into the required screens and fields. Organised specifications, reusable UI components and configuration rules into three linked libraries so teams could maintain each independently. Cross-Market Insurance Product and Distribution Mapping.
+Jul 2024 – Dec 2024 HSBC, Hong Kong I worked on digital transformation for insurance and personal banking, helping business, design and engineering teams translate product requirements into systems they could use across markets. UI Configuration Engine for Digital Products. Built a rules engine that helps teams determine which screens and fields the banking app needs for different insurance products.
 
 ## Customer Experience Design
 
@@ -1611,7 +1611,7 @@ Source ID cv:cv-kiwiview
 Original https://www.henryw.me/#/cv#cv-kiwiview
 Read https://ask.henryw.me/agent/sources/cv%3Acv-kiwiview?format=text
 
-Jun 2023 – Dec 2023 KiwiView International Limited, New Zealand Helped plan itineraries and group activities for travel and study tours, including local excursions for golf tour groups. Designed digital content and branded materials to introduce the programmes to prospective participants.
+Jun 2023 – Dec 2023 KiwiView International Limited, New Zealand I supported KiwiView’s travel and study-tour programmes through itinerary planning and promotional design. Itineraries and Group Activities. Helped plan itineraries and group activities for travel and study tours, including local excursions for golf tour groups. Promotional Design.
 
 ## Publications
 
@@ -1621,7 +1621,7 @@ Source ID cv:publications-preprints
 Original https://www.henryw.me/#/cv#publications-preprints
 Read https://ask.henryw.me/agent/sources/cv%3Apublications-preprints?format=text
 
-BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval H. Su*, H. Yen*, M. Xia*, W. Shi, N. Muennighoff, H. Wang , H. Liu, Q. Shi, Z. S. Siegel, M. Tang, R. Sun, J. Yoon, S. O. Arik, D. Chen, T. Yu ICLR 2025 Spotlight; arXiv:2407.12883
+BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval H. Su*, H. Yen*, M. Xia*, W. Shi, N. Muennighoff, H. Wang , H. Liu, Q. Shi, Z. S. Siegel, M. Tang, R. Sun, J. Yoon, S. O. Arik, D. Chen, T. Yu ICLR 2025 Spotlight; arXiv:2407.12883 Divergent Relationships Between Effort and Success in Human and AI Reasoning H. Wang Revision Submitted, Computational Brain & Behavior; arXiv:2606.26502
 
 ## Projects
 
@@ -1631,7 +1631,47 @@ Source ID cv:projects
 Original https://www.henryw.me/#/cv#projects
 Read https://ask.henryw.me/agent/sources/cv%3Aprojects?format=text
 
-AI × Self - Interactive Personal Archive Jun 2026 – Present Personal Built hybrid Search and retrieval-augmented Ask so visitors can find original material and ask questions about my work, ideas and experiences. Developed a system that selects sources and interactive components to compose a View around a visitor’s question. Each View is available as an illustrated article and a 3D exhibition.
+AI × Self - Interactive Personal Archive Jun 2026 – Present Personal Search and Ask. Built hybrid Search and retrieval-augmented Ask so visitors can find original material and ask questions about my work, ideas and experiences. View Composition. Developed a system that selects sources and interactive components to compose a View around a visitor’s question.
+
+## AI for IT Incident Monitoring and Triage
+
+CV
+Section cv
+Source ID cv:cv-incident-triage
+Original https://www.henryw.me/#/cv#cv-incident-triage
+Read https://ask.henryw.me/agent/sources/cv%3Acv-incident-triage?format=text
+
+Sep 2026 – Oct 2026 PwC Incident Investigation and Reporting. Built a Copilot Studio agent triggered by Dynatrace alerts. It collects correlated logs, retrieves similar ServiceNow incidents through rule-based filters and semantic matching, and posts likely causes, business impact and recommended checks in Microsoft Teams. Modelling Costs and Estimating Time Savings.
+
+## AI-Assisted Risk Review of Long Reports
+
+CV
+Section cv
+Source ID cv:cv-risk-review
+Original https://www.henryw.me/#/cv#cv-risk-review
+Read https://ask.henryw.me/agent/sources/cv%3Acv-risk-review?format=text
+
+Oct 2026 – Nov 2026 PwC Evidence Extraction and Risk Assessment. Built a two-stage AI workflow for monthly reports of about 300 pages each. A vision-language model extracts evidence from every page, then the workflow combines evidence across sections to flag potential risks. Defining Risk Criteria. Defined the evidence requirements and decision rules for more than five risk categories. Review Workspace and Demo.
+
+## UI Configuration Engine for Digital Products
+
+CV
+Section cv
+Source ID cv:cv-ui-configuration
+Original https://www.henryw.me/#/cv#cv-ui-configuration
+Read https://ask.henryw.me/agent/sources/cv%3Acv-ui-configuration?format=text
+
+Jul 2024 – Dec 2024 HSBC Product-to-UI Mapping. Built an Excel/VBA rules engine that uses insurance product specifications to identify which business scenarios apply. It generates a configuration that tells engineering which app screens and fields to use. Reusable Configuration Libraries. Organised product specifications, UI components and decision tables into linked libraries.
+
+## Marketing Data Integration and Dashboard Development
+
+CV
+Section cv
+Source ID cv:cv-marketing-data
+Original https://www.henryw.me/#/cv#cv-marketing-data
+Read https://ask.henryw.me/agent/sources/cv%3Acv-marketing-data?format=text
+
+Nov 2026 – Dec 2026 PwC Cross-Channel Data Integration. Developed Databricks SQL models with the team for an insurer’s monthly Power BI dashboard, integrating 100,000+ records from 20+ tables and supplying 50+ reporting fields. Metric Validation and Reconciliation. Traced DAX measures to source tables and reconciled dashboard results against prior reports.
 
 ## About Me
 
