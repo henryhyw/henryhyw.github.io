@@ -1,5 +1,5 @@
 {
-  "revision": "6350551bfa77f194175668e967599c3bf7c2c684504f829f6899207c0ded026f",
+  "revision": "5c571008dea6efe6dc55887bccbc076477f7d103113ad6f497a10d563e357942",
   "sources": [
     {
       "id": "education:overview",
@@ -275,7 +275,7 @@
       "id": "projects:insurance",
       "section": "projects",
       "page": "Builds",
-      "title": "Rules Engine for Insurance App Configuration",
+      "title": "UI Configuration Engine for Digital Products",
       "description": "One banking app supported many insurance products, each with different screens, fields, and conditional follow-ups. Business requirements described what a product needed to collect, design libraries described reusable screens and UI components, and engineering needed an executable configuration. The key dependency was the mapping between those representations across products and markets.",
       "url": "https://www.henryw.me/#/projects?to=insurance",
       "text": "One banking app supported many insurance products, each with different screens, fields, and conditional follow-ups. Business requirements described what a product needed to collect, design libraries described reusable screens and UI components, and engineering needed an executable configuration. The key dependency was the mapping between those representations across products and markets.\n\nThe core mapping was product specification to business scenarios to UI-component requirements. I reorganised the source information into linked libraries and decision tables so each layer could be maintained while the configuration rules connected them.\n\nThe production tool ran in Excel with a VBA engine. It supported conditional follow-up fields, wildcard matching, right-side rule overrides, and a dynamic form for non-technical users. I developed four versions and added an embedded tutorial so the tool could be maintained after my internship."
@@ -355,8 +355,8 @@
     {
       "id": "playbook:overview",
       "section": "playbook",
-      "page": "Rules Engine for Insurance App Configuration",
-      "title": "Rules Engine for Insurance App Configuration",
+      "page": "UI Configuration Engine for Digital Products",
+      "title": "UI Configuration Engine for Digital Products",
       "description": "Mapping insurance requirements to the app’s screens and fields At HSBC , I built an Excel/VBA rules engine that determines which screens and fields the banking app needs for each insurance product. Product specifications, reusable interface components and configuration rules are stored in three linked libraries, so teams can maintain each independently and regenerate the configuration when requirements change.",
       "url": "https://www.henryw.me/#/playbook",
       "text": "Mapping insurance requirements to the app’s screens and fields At HSBC , I built an Excel/VBA rules engine that determines which screens and fields the banking app needs for each insurance product. Product specifications, reusable interface components and configuration rules are stored in three linked libraries, so teams can maintain each independently and regenerate the configuration when requirements change. 00 Context"
@@ -364,7 +364,7 @@
     {
       "id": "playbook:first-the-problem",
       "section": "playbook",
-      "page": "Rules Engine for Insurance App Configuration",
+      "page": "UI Configuration Engine for Digital Products",
       "title": "Configuring the app for different insurance products",
       "description": "Across dozens of insurance products in multiple markets, the app needed different screens and questions. Travel insurance might need trip dates, motor insurance might need vehicle details, and an earlier answer could determine which follow-up question appeared. The team needed a way to express those differences and generate the corresponding configuration.",
       "url": "https://www.henryw.me/#/playbook#first-the-problem",
@@ -373,7 +373,7 @@
     {
       "id": "playbook:the-idea",
       "section": "playbook",
-      "page": "Rules Engine for Insurance App Configuration",
+      "page": "UI Configuration Engine for Digital Products",
       "title": "Making the configuration rules reusable",
       "description": "The required interface depended on combinations of product choices and conditions. I represented each relevant combination as a business scenario and defined rules for the components it required. This gave the engine a sequence it could evaluate, first establishing which scenarios applied, then selecting their screens and fields. Many products reuse the same definitions, conditions and components.",
       "url": "https://www.henryw.me/#/playbook#the-idea",
@@ -382,7 +382,7 @@
     {
       "id": "playbook:try-it",
       "section": "playbook",
-      "page": "Rules Engine for Insurance App Configuration",
+      "page": "UI Configuration Engine for Digital Products",
       "title": "Try the rules on a trip",
       "description": "Change a trip’s details and trace the result through the highlighted rules to its packing list. The example below shows how conditional questions and separate decision tables work together. 03 Automation",
       "url": "https://www.henryw.me/#/playbook#try-it",
@@ -391,7 +391,7 @@
     {
       "id": "playbook:from-the-packing-demo-to-the-production-tool",
       "section": "playbook",
-      "page": "Rules Engine for Insurance App Configuration",
+      "page": "UI Configuration Engine for Digital Products",
       "title": "Automating product configuration",
       "description": "In the production Excel/VBA tool, users entered specifications through a dynamic form. A compact notation in each field definition determined when follow-up questions appeared. The roughly 32 KB engine evaluated these inputs against the decision tables and generated the required UI-component configuration.",
       "url": "https://www.henryw.me/#/playbook#from-the-packing-demo-to-the-production-tool",
@@ -1437,9 +1437,9 @@
       "section": "cv",
       "page": "CV",
       "title": "Digital Transformation Intern",
-      "description": "Jul 2024 – Dec 2024 HSBC, Hong Kong Rules Engine for Insurance App Configuration . Built an Excel/VBA tool that turns product specifications into the required screens and fields. Organised specifications, reusable UI components and configuration rules into three linked libraries so teams could maintain each independently. Cross-Market Insurance Product and Distribution Mapping.",
+      "description": "Jul 2024 – Dec 2024 HSBC, Hong Kong UI Configuration Engine for Digital Products . Built an Excel/VBA tool that turns product specifications into the required screens and fields. Organised specifications, reusable UI components and configuration rules into three linked libraries so teams could maintain each independently. Cross-Market Insurance Product and Distribution Mapping.",
       "url": "https://www.henryw.me/#/cv#cv-hsbc",
-      "text": "Jul 2024 – Dec 2024 HSBC, Hong Kong Rules Engine for Insurance App Configuration . Built an Excel/VBA tool that turns product specifications into the required screens and fields. Organised specifications, reusable UI components and configuration rules into three linked libraries so teams could maintain each independently. Cross-Market Insurance Product and Distribution Mapping. Compared product availability and digital channels for 20+ insurance products across 10+ markets to support rollout planning. AI-Assisted Insurance Customer Acquisition. Designed a workflow that identifies prospective customers, matches them with products and advisers, and drafts personalised outreach for adviser review. Also contributed to discussions on staff oversight in AI-assisted medical document review."
+      "text": "Jul 2024 – Dec 2024 HSBC, Hong Kong UI Configuration Engine for Digital Products . Built an Excel/VBA tool that turns product specifications into the required screens and fields. Organised specifications, reusable UI components and configuration rules into three linked libraries so teams could maintain each independently. Cross-Market Insurance Product and Distribution Mapping. Compared product availability and digital channels for 20+ insurance products across 10+ markets to support rollout planning. AI-Assisted Insurance Customer Acquisition. Designed a workflow that identifies prospective customers, matches them with products and advisers, and drafts personalised outreach for adviser review. Also contributed to discussions on staff oversight in AI-assisted medical document review."
     },
     {
       "id": "cv:cv-kiwiview",
